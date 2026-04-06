@@ -51,6 +51,7 @@ In a (mostly positive) summary of the current (beginning of 2026) state of AI fo
 > _The mistakes have changed a lot - they are not simple syntax errors anymore, they are subtle conceptual errors that a slightly sloppy, hasty junior dev might do. The most common category is that the models make wrong assumptions on your behalf and just run along with them without checking. They also don’t manage their confusion, they don’t seek clarifications, they don’t surface inconsistencies, they don’t present tradeoffs, they don’t push back when they should, and they are still a little too sycophantic [telling users what they want to hear]._ — Andrej Karpathy[^karpathy-errors]
 
 [^karpathy-summary]: https://x.com/karpathy/status/2015883857489522876?s=20
+
 [^karpathy-errors]: https://x.com/karpathy/status/2015883857489522876
 
 ### Reviewer frustration
@@ -77,6 +78,7 @@ Somewhat tongue in cheek, software engineer Mike Judge notes:
 > _If so many developers are so extraordinarily productive using these tools, where is the flood of shovelware? We should be seeing apps of all shapes and sizes, video games, new websites, mobile apps, software-as-a-service apps — we should be drowning in choice. We should be in the middle of an indie software revolution. We should be seeing 10,000 Tetris clones on Steam._ — Mike Judge[^mike-judge-self-test]
 
 [^metr-study]: https://secondthoughts.ai/p/ai-coding-slowdown
+
 [^mike-judge-self-test]: https://mikelovesrobots.substack.com/p/wheres-the-shovelware-why-ai-coding
 
 Experiments to determine the "AI efficiency multiplier" are structured as follows: you generate a list of tasks. For each, you estimate how long it will take, and then flip a coin to decide whether you implement the solution using the "classic approach", or by using an agent. You then do the task, estimate how long it took, and note the time it _actually_ took.
